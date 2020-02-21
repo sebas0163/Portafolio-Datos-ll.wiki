@@ -6,3 +6,4 @@
 * Especificación del portafolio.
 * Se explica el trabajo extraclase, miércoles de semana 4.
 * Se explica el heap y cual es más ventajoso usar.
+* Punteros
