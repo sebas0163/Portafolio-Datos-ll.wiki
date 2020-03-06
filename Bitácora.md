@@ -26,3 +26,4 @@ Clase asíncrona.
 * Se inicia patrones de diseño y UML.
 * Poo(Herencia,clase abstractas,sobres-escritura,sobre-carga,polimorfismo).
 * Explicación extraclase 2
+***
