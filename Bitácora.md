@@ -9,6 +9,7 @@ No se impartieron lecciones.
 * Se explica el trabajo extraclase, miércoles de semana 4.
 * Se explica el heap y cual es más ventajoso usar.
 * Punteros
+***
 ## Semana 3
 ### Clase 1
 Se asistió a una charla.
@@ -21,3 +22,7 @@ Clase asíncrona.
 * Constructores.  
 ### Clase 2 06/03/20
 * Se sube el repositorio de ejemplos
+* Little endian y big endian
+* Se inicia patrones de diseño y UML.
+* Poo(Herencia,clase abstractas,sobres-escritura,sobre-carga,polimorfismo).
+* Explicación extraclase 2
