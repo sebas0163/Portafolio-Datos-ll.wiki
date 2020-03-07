@@ -11,9 +11,9 @@ No se impartieron lecciones.
 * Punteros
 ***
 ## Semana 3
-### Clase 1
+### Clase 1 26/02/20
 Se asistió a una charla.
-### Clase 2
+### Clase 2 28/02/20
 Clase asíncrona.
 ***
 ## Semana 4
