@@ -1,5 +1,9 @@
 ## Semana 1
-### Clase 1
+### Clase 1 12/02/20
+* Se revisa el programa del curso.
+* Se inicia con administración de la memoria.
+### Clase 2 14/02/20
+No asistí a clase.
 ***
 ## Semana 2
 ### Clase 1 19/02/20
@@ -27,3 +31,9 @@ Clase asíncrona.
 * Poo(Herencia,clase abstractas,sobres-escritura,sobre-carga,polimorfismo).
 * Explicación extraclase 2
 ***
+## Semana 5
+### Clase 1 11/03/20
+* Composición y acoplamiento.
+* Se inicia el tema de UML
+* Clase se interrumpe por reunión.
+### Clase 2 13/03/20
