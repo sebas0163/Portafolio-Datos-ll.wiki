@@ -11,3 +11,32 @@ El sistema operativo posee un API que ayuda a manejar recursos abstractos y tien
 * Administra procesos.
 * Administra memoria.
 * Administra la entrada y salida de datos.
+
+### Características de la administración de memoria.
+* La administración de memoria se puede observar como un todo, es decir que solo un proceso la puede usar y se puede ver como el proceso de memoria virtual.
+* La RAM es cara y prestigiosa, por lo que la memoria debe de administrar la memoria.
+* Antes la memoria no tenia separación y todo tenia acceso a la memoria, por lo que no se podían ejecutar varios programas a la vez. Ante este problema se optó por la re-localización estática, pero no funcionó.
+* Cada proceso tiene su espacio de memoria reservado.
+* Re-localización dinámica: si el programa crece, busca espacio.
+* Swapping for multiprogram:
+
+// clase a la que falté.
+
+
+Continuación
+# Heap y Stack
+
+*La forma en la está organizada la memoria depende del lenguaje.
+
+## Heap
+El heap se administra por el programador, esto se hace mediante el Calloc y el Malloc (se asigna el tamaño de memoria que se desea reservar) -> free para liberar y realloc.
+
+Se puede evitar el heap, pero la idea de c y c++ es interactuar con la memoria. Los tipos tiene tamaños asignado (ejemplo sizeof(int)), y el asterisco simboliza un puntero, ejemplo (int* num).
+
+* El virtual machine de Java es híbrido, lo que lo hace portable, esto diferente de c y c++, ya que este se encarga de transformarlo a binario 
+
+Siempre se debe de liberar memoria después de usarla, ya que si no se hace hay un hueco de memoria que se le llama memory leak. La memoria se debe compactar, para evitar tener la memoria fragmentada.
+
+Si la memoria se encuentra fragmentada la reasignación que hace el sitema operativo es costosa .
+
+
