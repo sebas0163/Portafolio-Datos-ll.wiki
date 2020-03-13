@@ -85,4 +85,25 @@ Si coloco únicamente ptr lo que me devuelve es el espacio de memoria al que apu
 
 * Cuando dos punteros diferentes apuntan al mismo espacio de memoria se le denomina sharing.
 ### Deep Copy
-Se hace una copia de lo apuntado en el puntero 
+Se hace una copia de lo apuntado en el puntero, ejemplo:
+
+int* puntero2 = malloc (sizeof (int));
+* puntero2 = *puntero.
+
+Si se desea apuntar a un puntero se utiliza doble asterisco, ejemplo: 
+
+int** pointer_p = &pointer;
+
+Un puntero pesa 2 bytes 
+* Paso por referencia: se pasa el puntero.
+* paso por valor: se pasa el apuntado.
+
+En C para asignar un puntero se usa malloc y para liberar se usa free, en c++ se usa new y delete.
+
+Un bad pointer es aquel que existe pero no apunta a nada. 
+### Vectores en punteros
+Cuando se implementa un vector en un puntero, este apunta a la primera posición, de otra forma sería:
+
+int* vec;
+vec = (int*) malloc(sizeof (int)*3); -----> donde el tres es la cantidad de datos que se van a guardar.
+
