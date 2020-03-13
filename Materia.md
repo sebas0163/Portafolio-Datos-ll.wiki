@@ -51,4 +51,38 @@ Si la memoria se encuentra fragmentada la reasignación que hace el sitema opera
 * Desventajas: solo existe en un cierto rango, no puede comunicarse con otra función.
 
 # Punteros 
+Apuntan a la memoria, son una referencia a la parte de la memoria donde se guarda la información.
 
+//adjuntar ejemplo
+
+Solo con ellos se puede manipular la memoria, en c. El nombre de la variable es el identificador de la posición de la memoria. Guarda una referencia.
+
+El asterisco define la variable como un puntero, ejemplo:
+
+int* numero;
+
+Siempre se especifica a que tipo va a apuntar, para evitar errores y sea más fácil saber cuantos bytes leer luego.
+Para asignar un valor de memoria se usa & y para obtener el valor se usa el *.
+
+## Puntero Genérico o Puntero Void
+El puntero void es una excepción a tener que asignarle un tipo a un puntero.
+
+Ejemplo:
+
+int data = 2;
+
+void* ptr; 
+
+int* int_ptr;
+
+ptr = &data;
+int_ptr = (int*)ptr; -----> esto es casteo.
+
+En C no se hace casting solo se dice int_ptr = ptr;
+
+
+Si coloco únicamente ptr lo que me devuelve es el espacio de memoria al que apunta, si coloco &ptr, me devuelve el espacio de memoria del puntero.
+
+* Cuando dos punteros diferentes apuntan al mismo espacio de memoria se le denomina sharing.
+### Deep Copy
+Se hace una copia de lo apuntado en el puntero 
