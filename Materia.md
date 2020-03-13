@@ -26,7 +26,7 @@ El sistema operativo posee un API que ayuda a manejar recursos abstractos y tien
 Continuación
 # Heap y Stack
 
-*La forma en la está organizada la memoria depende del lenguaje.
+La forma en la está organizada la memoria depende del lenguaje.
 
 ## Heap
 El heap se administra por el programador, esto se hace mediante el Calloc y el Malloc (se asigna el tamaño de memoria que se desea reservar) -> free para liberar y realloc.
@@ -37,6 +37,18 @@ Se puede evitar el heap, pero la idea de c y c++ es interactuar con la memoria. 
 
 Siempre se debe de liberar memoria después de usarla, ya que si no se hace hay un hueco de memoria que se le llama memory leak. La memoria se debe compactar, para evitar tener la memoria fragmentada.
 
-Si la memoria se encuentra fragmentada la reasignación que hace el sitema operativo es costosa .
+Si la memoria se encuentra fragmentada la reasignación que hace el sitema operativo es costosa.
 
+### ¿Qué usar Heap o Stack?
+* Heap: se usa para grandes bloques de memoria, cuando se desea mantener una variable por mucho tiempo, o cuando se desea que una estructura crezca dinámicamente, esto para tener mayor control. También permite usar variables a nivel global.
+* Stack: se usa para variables de tipo conocido que no crecen constantemente, y solo se usen en un método.
+
+### Ventajas y desventajas del Heap
+* Ventajas: más control en la memoria. 
+* Desventajas: más bugs y más trabajos.
+### Ventajas y desventajas del Stack
+* Ventajas: usa solo copias locales, economiza tiempo y espacio temporal.
+* Desventajas: solo existe en un cierto rango, no puede comunicarse con otra función.
+
+# Punteros 
 
