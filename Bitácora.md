@@ -37,3 +37,6 @@ Clase asíncrona.
 * Se inicia el tema de UML
 * Clase se interrumpe por reunión.
 ### Clase 2 13/03/20
+* Se asigna la reposición de clase para el lunes de 7 a 9pm.
+* Se realiza Quiz 1.
+* Continuación UML.
