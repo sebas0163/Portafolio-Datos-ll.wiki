@@ -245,11 +245,21 @@ getNum() : int;
 ### Relaciones
 * Asociación: conexión entre dos objetos.
 * Dependencia: un elemento depende de otro, A depende de B.
-* Generalización: herencia.
+* Generalización: herencia, apunta al padre y este puede ser abstracto.
 * Realización: relación entre la especificación y su implementación (interfaces).
 * Uso: relación en que cada elemento usa otro de otra clase para funcionar.
  
+![](https://github.com/sebas0163/Portafolio-Datos-ll/blob/master/diagrama%20de%20objetos.png)
 
+### Agregación y Composición
+* Agregación: Los objetos que la conforman son diferentes, si se elimina el contenedor el contenido todavía existe.
+* Composición: Si no hay contenedor el contenido no existe.
+
+![](https://notenmathematik.files.wordpress.com/2010/05/figura7_11_thumb.png?w=144)
+
+Ejemplo de realización 
+
+![](https://github.com/sebas0163/Portafolio-Datos-ll/blob/master/realizacion.png)
 
 
 
