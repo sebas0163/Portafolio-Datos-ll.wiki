@@ -266,3 +266,11 @@ Muestra todo lo relacionado a una acción en específica en un solo componente.
 
 ![](https://www.researchgate.net/profile/Luisa_Rincon4/publication/326583732/figure/fig4/AS:652028158152704@1532467035718/Figura-39-Diagrama-de-Componentes-Aplicacion-Tiempo-Laborado.png)
 
+### Diagrama de Despliegue 
+
+Básicamente es colocar donde van a estar físicamente los componentes.
+
+![](https://diagramasuml.com/wp-content/uploads/2018/11/despliegue-1.png)
+
+
+
