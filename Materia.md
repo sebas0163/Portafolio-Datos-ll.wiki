@@ -221,6 +221,35 @@ Se compone de tres modelos:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Notacion_Caso_de_Uso.svg/250px-Notacion_Caso_de_Uso.svg.png)
 
 
+### Especificación
+*Platilla de alto nivel.
+* Posee varios flujos, uno básico o predeterminado y uno alternativo.
+
+Generalización: Permite reemplazar el comportamiento del caso base. Es una relación más teórica
+
+## Modelo de objetos
+
+### Diagrama de clases
+* Da un vista estática.
+* Muestra la estructura del objeto (estructuras de datos, y operaciones).
+* No posee información de comportamiento dinámico (es decir al tiempo de ejecución).
+
+![](https://user.oc-static.com/upload/2018/01/26/15169802129988_Diagrama%20de%20Clase%20(3).png)
+
+* En la representación del objeto los tipos de retorno y los tipos de los atributos se muestran así:
+
+num : int
+getNum() : int;
+
+
+### Relaciones
+* Asociación: conexión entre dos objetos.
+* Dependencia: un elemento depende de otro, A depende de B.
+* Generalización: herencia.
+* Realización: relación entre la especificación y su implementación (interfaces).
+* Uso: relación en que cada elemento usa otro de otra clase para funcionar.
+ 
+
 
 
 
