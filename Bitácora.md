@@ -40,14 +40,14 @@ Clase asíncrona.
 * Se asigna la reposición de clase para el lunes de 7 a 9pm.
 * Se realiza Quiz 1.
 * Continuación UML.
-
+***
 ## Semana 4 (Repaso)
 ### Clase 1 29/04/20
 *Establecer contacto con los profesores.
 * Estructura del manejo de las semanas de repaso.
 ### Clase 2 1/05/20
 * Feriado
-
+***
 ## Semana 5 (repaso)
 ### Clase 1 06/05/20
 * Se plantean cambios en la evaluación.
@@ -56,7 +56,7 @@ Clase asíncrona.
 ### Clase 2 08/05/20
 * Se continua con los repasos.
 * se retoma el hilos con UML.
-
+***
 ## Semana 6
 ### Clase 1 13/05/20
 * Se toma el tema de patrones de diseño
@@ -66,3 +66,4 @@ Clase asíncrona.
 * Se explica Trabajo extraclase 2.
 * Se aclaran dudas del proyecto.
 * se inicia el tema de Análisis de software.
+***
