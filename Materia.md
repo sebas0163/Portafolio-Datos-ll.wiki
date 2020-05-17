@@ -131,3 +131,79 @@ El Big el menos significativo se guarda en la dirección más alta.
 
 ![](https://sites.google.com/site/arquitectura1500/_/rsrc/1479348961702/home/big-endian-vs-little-endian/%C3%ADndice.png)
 
+
+# POO (Programación Orientada a Objetos)
+
+### Objetos
+* Un objeto es la instancia de una clase que empaqueta datos y funciones. 
+* La interacción de un objeto se presenta cuando un objeto llama otro. 
+* Los objetos son encapsulados, se puede decir que la forma de interactuar con un objeto es ,ediante sus métodos.
+
+### Métodos
+* La firma de un método es su encabezado.
+* La interfaz de un método es el mismo método sin su implementación --------> int metodo(int num);
+* El conjunto de métodos públicos son conocidos como la interfaz del objeto.
+
+
+Cuando una instancia es creada, lo que pasa es que se le asigna memoria a un objeto.
+
+### Herencia
+* Su fin es reutilizar código.
+* Una clase hijo solo puede tener un padre, pero esto se rompe en C++.
+* Si se usa sobreescritura el método del hijo tiene más poder que el del padre.
+
+### Clase Abstractas
+* Define una interfaz en común para subclases.
+* Sirven para implementar de diferentes formas los mismos métodos.
+* No puede ser implementada, solo extendida.
+* Puede tener métodos abstractos o concretos.
+
+### Sobreescritura
+* se define con la redefinición de un método del padre en el hijo.
+
+### Sobrecarga
+* Se refiere a la definición de  los mismos métodos en una clase, solo que difieren en parámetros.
+* Se pueden sobrecargar operadores.
+
+### Polimorfismo
+* En general es tratar un objeto como otro.
+* Permite a una clase sobreescribir un método del padre.
+* Cuando se hace la solicitud de un método y la asociación del método y el objeto se hacen en el tiempo de ejecución se le llama polimorfismo dinámico.
+
+Un objeto puede ser usado por composición o Herencia.
+* Herencia: se define un objeto en términos de otro.
+* Composición: se crea un objeto nuevo a partir de un la reutilización de otros objetos. Ejemplo: clase mano se compone de clase dedos y clase uñas.
+
+
+### Cohesión y Acople
+* Acoplamiento: es la interdependencia entre clases.
+* Cohesión: es cuando hay muchos métodos en una sola clase, esto produce muchas llamadas dentro del objeto.
+* Se busca tener un bajo acople y una alta cohesión. Sin embargo, los extremos son malos.
+* Se busca un equilibrio.
+
+### UML (UNIFIED MODELING LENGUAJE)
+En un proyecto es necesario un balance entre planificación y codificación, por lo que se deben de buscar metodologías de desarrollo, administración de proyectos, buenas prácticas, frameworks y estándares y buenas herramientas.
+
+Es una notación formal de ingenieros en computación. Es un lenguaje universal, cualquier informático lo puede entender.
+
+Es creado por la unión de varias metodologías BOOCH, OOSE (oriented Object System Engineer), OMTE (object modeling tecnic), todo esto en el 96. Su fin es comunicar, visualizar, entender y controlar los riesgos. Posterior IBM compra UML.
+
+La OMG lo define como estándar.
+
+Modelar se considera una buena práctica. Prácticamente el UML es una abstraccion de la realidad.
+
+Se compone de tres modelos:
+* Funcional
+* De objetos
+* Dinámico
+ 
+## Modelo Funcional 
+
+### Diagrama de casos
+* Unidad funcional coherente expresada en cambio de información.
+* Se define como la interacción del sistema con diversos actores.
+
+
+
+
+
