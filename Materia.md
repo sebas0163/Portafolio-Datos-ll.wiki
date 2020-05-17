@@ -107,3 +107,27 @@ Cuando se implementa un vector en un puntero, este apunta a la primera posición
 int* vec;
 vec = (int*) malloc(sizeof (int)*3); -----> donde el tres es la cantidad de datos que se van a guardar.
 
+Para hacer que un puntero apunte a otro puntero se establece de la siguiente manera:
+ 
+** pointer_pointer = &ptr; -------> siendo ptr un puntero
+
+Un puntero pesa dos bytes. Y en su declaración se le debe de asignar un valor.
+* Se puede asignar un Nullptr o reservar el espacio con el operador new. Ejemplo : int* ptr = new int;
+* Pointer sharing: se refiere a cuando dos punteros apuntan a la misma dirección de memoria.
+
+El paso de parámetros por referencia se refiere a cuando se envía el puntero y el paso por valor cuando se envía el el apuntado.
+
+Si se pasa por valor, se crea una copia del parámetro y se envía, pero si se envía por referencia, la variable si sufre modificaciones. 
+
+En C para la asignación de un puntero se usa Malloc y para liberar se usa free, mientras que en c++ se usa new y delete. Esto se usa para evitar un badpointer.
+* Bad Pointer: puntero que no apunta a nada.
+
+# Little endian y Big endian.
+Se refiere a cómo la información es guardada en memoria.
+
+El little el byte menos significativo es el que obtiene la última posición de memoria.
+
+El Big el menos significativo se guarda en la dirección más alta.
+
+![](https://sites.google.com/site/arquitectura1500/_/rsrc/1479348961702/home/big-endian-vs-little-endian/%C3%ADndice.png)
+
