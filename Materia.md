@@ -181,6 +181,10 @@ Un objeto puede ser usado por composición o Herencia.
 * Se busca tener un bajo acople y una alta cohesión. Sin embargo, los extremos son malos.
 * Se busca un equilibrio.
 
+![](https://github.com/sebas0163/Portafolio-Datos-ll/blob/master/ACOPLE.png)
+
+* Se puede observar en el diagrama que A es acoplado a B e indirectamente a C.
+
 ### UML (UNIFIED MODELING LENGUAJE)
 En un proyecto es necesario un balance entre planificación y codificación, por lo que se deben de buscar metodologías de desarrollo, administración de proyectos, buenas prácticas, frameworks y estándares y buenas herramientas.
 
@@ -202,6 +206,19 @@ Se compone de tres modelos:
 ### Diagrama de casos
 * Unidad funcional coherente expresada en cambio de información.
 * Se define como la interacción del sistema con diversos actores.
+* Fragmenta el sistema en una serie de transacciones con sentido para el usuario.
+* Posee una especificación de los datos, los cuales son el flujo detallado y el flujo alternativo.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/UML_diagrama_caso_de_uso.svg/1200px-UML_diagrama_caso_de_uso.svg.png)
+
+* Se le deben de especificar como es la entrada de datos y los distintos flujos que puede tomar.
+
+### Relaciones
+* Asociación: asociación entre un actor y el caso de uso en el que participa.
+* Extensión: es la inserción de datos adicionales en un caso base que no se conozca <<extend>>.
+* Include: La inserción de un comportamiento adicional en un caso base base que la describe explicitamente. -------> << include >>
+* Generalización: herencia.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Notacion_Caso_de_Uso.svg/250px-Notacion_Caso_de_Uso.svg.png)
 
 
 
