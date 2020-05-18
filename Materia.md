@@ -307,13 +307,17 @@ Encapsula el conocimiento de todas las clases u objetos que el sistema usa. Tamb
 Separa la construcción de un objeto complejo de su representación, así un mismo constructor puede crear varias representaciones.
 
 
-* **Estructura**
-
+* **Estructura:**
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Builder_UML_class_diagram.svg/800px-Builder_UML_class_diagram.svg.png)
 
+* **Colaboraciones:**
 
+![](https://mindwaresrl.com/wp-content/uploads/2015/12/secuencia-builder.png)
 
+Donde el cliente es el que crea al director y se encarga de configurarlo para la creación y el director se encarga de la creación de todas las partes y devuelver el producto.
 
-
+* **¿Cuándo aplicar?**
+1. Usar cuando el objeto tiene que ser independiente de las partes que lo componen y de como son creadas.
+2. Cuando se necesitan diferentes representaciones del objeto.
 
