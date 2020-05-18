@@ -272,5 +272,48 @@ Básicamente es colocar donde van a estar físicamente los componentes.
 
 ![](https://diagramasuml.com/wp-content/uploads/2018/11/despliegue-1.png)
 
+## Modelo Dinámico 
+### Diagrama de secuencias
+* Define como se realizan las llamadas de los métodos.
+* Se incluyen las clases desde arriba.
+* En síntesis muestra el proceso de ejecución de un programa (Comportamiento dinámico).
+
+![](https://ingsotfwarekarlacevallos.files.wordpress.com/2015/07/81.png?w=640)
+
+# Patrones de Diseño 
+* Su funcionalidad es reutilizar código de soluciones, que en su momento fueron muy bien empleadas, en un proyecto.
+* Como es una solución general, este se puede adaptar a un problema, pero no siempre puede ser utilizado.
+* Son conocidos a nivel mundial, y son aprobados.
+* No se deben de usar solo por usarlos.
+
+Cada patrón está compuesto por los siguientes elementos:
+* Nombre: describe el patrón.
+* Problema: describe cuando usarlo y en bajo qué contexto.
+* Solución: describe los elementos que pueden arreglar el problema.
+* Consecuencias: evalúa los resultados de la implementación del patrón. Analiza los costos, beneficios y las alternativas.
+
+Los patrones se clasifican por propósito y alcance.
+* Propósito: Creacional(proceso de creación), estructural (Composición de los objetos y clases) y comportamiento (interacción entre clases y objetos).
+* Alcance: Clases (interacción entre clases y subclases) u Objetos (interacción entre objetos y como estos cambian en el proceso de ejecución).
+
+![](https://2.bp.blogspot.com/-JGFgyyxSvLY/UdtNkarILWI/AAAAAAAAACA/dlNQztnFmdY/s1600/1.png)
+
+## Creacionales
+Se encargan de la abstraer el proceso de instanciación. Permite crear un sistema independiente de creación, composición y representación de los objetos.
+
+Encapsula el conocimiento de todas las clases u objetos que el sistema usa. También permite ocultar como las clases son creadas y puestas juntas.
+
+### Builder
+Separa la construcción de un objeto complejo de su representación, así un mismo constructor puede crear varias representaciones.
+
+
+* **Estructura**
+
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Builder_UML_class_diagram.svg/800px-Builder_UML_class_diagram.svg.png)
+
+
+
+
 
 
