@@ -315,9 +315,15 @@ Separa la construcción de un objeto complejo de su representación, así un mis
 
 ![](https://mindwaresrl.com/wp-content/uploads/2015/12/secuencia-builder.png)
 
-Donde el cliente es el que crea al director y se encarga de configurarlo para la creación y el director se encarga de la creación de todas las partes y devuelver el producto.
+Donde el cliente es el que crea al director y se encarga de configurarlo para la creación y el director se encarga de la creación de todas las partes y devolver el producto.
 
 * **¿Cuándo aplicar?**
 1. Usar cuando el objeto tiene que ser independiente de las partes que lo componen y de como son creadas.
 2. Cuando se necesitan diferentes representaciones del objeto.
 
+* **Consecuencias**
+Permite variar con la representación interna del producto, haciendo que no se pueda observar la estructura interna del producto, ocultando el proceso de ensamblado. Solo se necesita un nuevo constructor para la modificación interna de un producto.
+
+Aísla el proceso de construcción del de representación mediante el ocultamiennto del proceso de creación ya que el cliente no necesita saber más información sobre este proceso. Un director puede reutilizar diferentes constructores.
+
+Permite más control del proceso de construcción.
