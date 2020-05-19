@@ -372,3 +372,40 @@ Se encargan de como las clases u objetos son compuestos. Describe la forma en co
 * **Ejemplo**
 
 ![](https://1.bp.blogspot.com/-BtyevRhJ8kQ/V8RcRgr9gSI/AAAAAAAAG5Y/Xqh86wVJvQgfMLC3XCs1RRP8HLFeFRCiwCLcB/w1200-h630-p-k-no-nu/adapter_design_pattern_in_java_example.png)
+
+* **¿Cuándo Aplicar?**
+1. Cuando se desea utilizar un clase existente pero su interfaz es incompatible.
+2. Cuando se quiere reutilizar clases que cooperen juntas pero no son necesariamente compatibles.
+3. Cuando se hay muchas subclases, pero no es práctico subclasificar todas. (Objetos unicamente).
+
+* **Consecuencias (Clases)**
+1. No funciona cuando se desea adaptar un clase y todas sus subclases.
+2. Se sobrescriben algunas funcionalidades del adaptado.
+
+* **Consecuencias (Objetos)**
+1. Se pueden añadir funcionalidades a todos los adaptee.
+2. Es difícil sobrescribir funcionalidades.
+
+## Comportamiento 
+Están relacionados con los algoritmos y la asignación de responsabilidades de estos. Se involucran en la comunicación e interacción de objetos y clases.
+
+### Observer
+* **Propósito**
+1. Establece una relación una a muchos entre clases y objetos. Así si un objeto cambia todos los dependientes a este son notificados.
+
+* **Estructura**
+![](https://i.stack.imgur.com/TeMye.png)
+
+* **Colaboraciones** 
+1. El sujeto concreto notifica de cualquier cambio a sus observadores, esto para evitar que los estados de estos sean inconsistentes con el del sujeto concreto.
+2. El observador concreto puede solicitar más información sobre el cambio.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/SecuenciaObservador.png/440px-SecuenciaObservador.png)
+
+* **Ejemplo**
+
+![](https://www.researchgate.net/profile/Michael_Perscheid/publication/224198176/figure/fig2/AS:667774309388288@1536221210042/Observer-pattern-running-example.png)
+
+* **¿Cuándo aplicar?**
+1. Cuando un objeto cambia su estado y desea notificar a todos los dependientes si saber quienes son.
+2. Cuando hay una dependencia de A con B.
