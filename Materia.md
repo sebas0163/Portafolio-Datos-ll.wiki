@@ -409,3 +409,20 @@ Están relacionados con los algoritmos y la asignación de responsabilidades de 
 * **¿Cuándo aplicar?**
 1. Cuando un objeto cambia su estado y desea notificar a todos los dependientes si saber quienes son.
 2. Cuando hay una dependencia de A con B.
+
+* **Consecuencias** 
+1. Desacopla al sujeto de los observadores.
+2. No se sabe de la presencia de los observadores ni el costo del cambio en todo el sistema.
+3. Es difícil que los observadores sepan que cambió. 
+
+// Cadena de responsabilidad.
+
+# Calidad de Software
+Se puede hablar de calidad en el proceso de creación de software y y calidad en el producto. El objetivo de la calidad de software es que el cliente reciba lo que espera.
+
+* En el proceso: se espera que se sigan algunos lineamientos de la mejor forma y al menor costo. El proceso es vital.
+* En el producto: se habla del tiempo de ejecución.
+
+
+
+
