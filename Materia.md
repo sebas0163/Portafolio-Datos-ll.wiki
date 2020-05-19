@@ -324,6 +324,51 @@ Donde el cliente es el que crea al director y se encarga de configurarlo para la
 * **Consecuencias**
 Permite variar con la representación interna del producto, haciendo que no se pueda observar la estructura interna del producto, ocultando el proceso de ensamblado. Solo se necesita un nuevo constructor para la modificación interna de un producto.
 
-Aísla el proceso de construcción del de representación mediante el ocultamiennto del proceso de creación ya que el cliente no necesita saber más información sobre este proceso. Un director puede reutilizar diferentes constructores.
+Aísla el proceso de construcción del de representación mediante el ocultamiento del proceso de creación ya que el cliente no necesita saber más información sobre este proceso. Un director puede reutilizar diferentes constructores.
 
 Permite más control del proceso de construcción.
+
+## Estructurales
+Se encargan de como las clases u objetos son compuestos. Describe la forma en como son compuestos los objetos y permiten crear nuevas funcionalidades.
+
+### Facade (Fachada)
+
+* **Propósito**
+1. Se utiliza para unificar varias interfaces en una más simple.
+2. Permite crear una interfaz de muy alto nivel que permite acceder de forma más fácil a las demás.
+
+* **Estructura**
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Facade_UML_class_diagram.svg/1000px-Facade_UML_class_diagram.svg.png)
+
+* **Colaboraciones**
+1. El cliente se comunica con los subsistemas mediante el uso de la fachada, esta recibe los datos y los envía a los subsitemas correspondientes.
+2. El cliente no tiene acceso a los subsistemas.
+
+* **Ejemplo**
+![](https://www.w3big.com/design-pattern/facade_pattern_uml_diagram.jpg) 
+
+* **¿Cuándo aplicar?**
+1. Cuando se desea tener una interfaz o entrada más simple a un sistema complejo
+2. Cuando las interacciones de los clientes con las implementaciones son demasiadas y se desea "desacoplar" el sistema.
+3. Cuando se desea esconder la complejidad de un sistema.
+
+* **Consecuencias**
+1. Acople bajo
+2. Interfaz sencilla
+3. No previene que los clientes accedan a las clases directamente.
+
+### Adapter
+* **Propósito**
+1. Convierte una interfaz de una clase en una que el cliente espere.
+2. Permite que dos clases que no son compatibles puedan trabajar juntas.
+
+* **Estructura**
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/e5/W3sDesign_Adapter_Design_Pattern_UML.jpg)
+
+* **Colaboraciones**
+1. El cliente ejecuta las operaciones del adapter y el adapter ejecuta las del adaptee.
+
+* **Ejemplo**
+
+![](https://1.bp.blogspot.com/-BtyevRhJ8kQ/V8RcRgr9gSI/AAAAAAAAG5Y/Xqh86wVJvQgfMLC3XCs1RRP8HLFeFRCiwCLcB/w1200-h630-p-k-no-nu/adapter_design_pattern_in_java_example.png)
