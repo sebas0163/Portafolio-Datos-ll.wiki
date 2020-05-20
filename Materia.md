@@ -494,12 +494,23 @@ Siempre se asume que un array está ordenado.
 * Hashing simple es una función de identidad -----> no es muy usada ya que el calor es igual al indice.
 * Las mejores funciones para el hashing son las biyectivas e inyectivas.
 * Dato = valor = key.
-* Otra opción es usar los números primos, así el indice es el residuo de la división con este.
-* También se puede usar el cuadrado de un valor. Se toman r dígitos de los que están en medio y estos va a ser los indices. Esto valores estan entre 0 y (2^r)+1.
-* Método del truncado, se ignora parte del dato y se usa el resto. No siempre son sucesivos.
+* **Método de los números primos**: así el indice es el residuo de la división con este.
+* **Método del cuadrado**: se toman "r" dígitos de los que están en medio y estos va a ser los indices. Esto valores estan entre 0 y (2^r)+1.
+* **Método del truncado**: se ignora parte del dato y se usa el resto. No siempre son sucesivos.
+* **Folding**: divide el dato en partes y combina estas parte con aritmética (+,-,*,/).
 * Se puede definir cualquier función que se desee. 
-* Folding: divide el dato en partes y combina estas parte con aritmética (+,=,-,+).
+* **Problemas**: colisiones, dos o más valores pueden manejar varios indices (no hay problema si se usa la estructura adecuada, pero es un poco más lenta la búsqueda), es muy difícil evitarla. Y también afecta una mala elección de la función.
+* **Problema 2** es que un indice está vacío y otro está muy lleno, lo cual es muy difícil de buscar. --------> se pueden combinar algoritmos con estructuras.
+* **Problema 3**: tablas de hash pequeñas y con muchos valores por ser ordenados. Puede ser ventaja y desventaja. ------> la idea del hash es acceder de forma directa. 
+* Las colisiones son muy costosas.
+* **Lidiar con las colisiones**: 
 // adjuntar ejemplos de cada función
+
+## Pathfinding
+* Busca la ruta más corta (en tiempo o costo) entre dos datos entre dos datos.
+* Basado en el algoritmo de Dijkstra.
+* Se usa para resolver acertijos.
+* 
 
 
 
