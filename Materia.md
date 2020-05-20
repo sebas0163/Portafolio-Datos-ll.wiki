@@ -509,8 +509,33 @@ Siempre se asume que un array está ordenado.
 ## Pathfinding
 * Busca la ruta más corta (en tiempo o costo) entre dos datos entre dos datos.
 * Basado en el algoritmo de Dijkstra.
-* Se usa para resolver acertijos.
+* Se usa para resolver laberintos.
+* Explora sus nodos adyacentes y calcular el más cercano, así se exploran los adyacentes, se logra conocer varia información y se calcula la ruta más corta.
+* Es un algoritmo que se ejecuta sobre una matriz.
+* Este tipo de algoritmos se ejecuta en juegos de estrategia
+* **La forma más simple**: 
+* **Random bouncing**: hay obstáculos, se toma el camino más fácil aleatoriamente, es sencillo, pero puede ser costos.
+* Object Tracing: si usted sigue el muro a la derecha o a la ziquierda, este se sigue. Básicamente es ir directamente a la meta y cuando se encuentre un muro se va "pegado" a la pared, evada el obstaculo hasta que se pueda llegar a la méta.
+
+// añadir ejemplos del juego
+
+## Bread-firsth Search:
+* Basado en grafos de búsqueda.
+* Se usa cola para esta búsqueda.
+* El primero en amplitud es el más a la izquierda. ----> con cola.
+* El primero en profundidad es el hijo más a la izquierda. ------> con pila.
+* Si hay un camino a la meta, este lo encuentra.
+* Es inefeciente y los movimientos diagonales son costosos.
+// ver los pasos.
+
+### Distnace-First Search
+
+// ver diapositivas 
+
+## La mejor heuristica
+* Basado en la distancia más cercana al objetivos.
 * 
+
 
 
 
