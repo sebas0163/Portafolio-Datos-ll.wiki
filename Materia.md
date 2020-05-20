@@ -482,6 +482,25 @@ Siempre se asume que un array está ordenado.
 * El medio se calcula de la siguiente forma: (low + ((dato- array[low])*high)-low)/(array[high]-array[low]). Ahora se parte del medio.
 * Ya con el medio calculado, el nuevo low va a ser dependiendo de si se trabaja con la parte derecha o izquierda del array, si es con la izquierda sigue igual, pero si es con la derecha sería el medio +1.
 * El high se rige igual si, pero este cambia si se trabaja con la parte derecha, que sería el medio -1.
+* Es más eficiente
+### Hashing
+* Se basa en el cálculo de los valores por una función.
+* Se accede directamente, a partir del valor se puede acceder al índice.
+* Se evalúa el valor en una función y este cacula un indice (x,y).
+* Un indice (celda)puede tener varios valores (como una lista).-------> lista de listas.
+* Mapea grandes datos en unos más pequeños.
+* Es muy rápido.
+* Cada celda se le llama bucket.
+* Hashing simple es una función de identidad -----> no es muy usada ya que el calor es igual al indice.
+* Las mejores funciones para el hashing son las biyectivas e inyectivas.
+* Dato = valor = key.
+* Otra opción es usar los números primos, así el indice es el residuo de la división con este.
+* También se puede usar el cuadrado de un valor. Se toman r dígitos de los que están en medio y estos va a ser los indices. Esto valores estan entre 0 y (2^r)+1.
+* Método del truncado, se ignora parte del dato y se usa el resto. No siempre son sucesivos.
+* Se puede definir cualquier función que se desee. 
+* Folding: divide el dato en partes y combina estas parte con aritmética (+,=,-,+).
+// adjuntar ejemplos de cada función
+
 
 
 
