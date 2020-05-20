@@ -67,3 +67,6 @@ Clase asíncrona.
 * Se aclaran dudas del proyecto.
 * se inicia el tema de Análisis de software.
 ***
+## Semana 7 
+### Clase 1 20/05/20
+* Se inicia con algoritmos de búsqueda (hash,búsqueda binaria, búsqueda por interpoblación, pathfinding)
