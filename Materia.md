@@ -429,6 +429,8 @@ Se puede hablar de calidad en el proceso de creación de software y y calidad en
 
 Son términos independientes.
 
+### Testing 
+
 
 
 
