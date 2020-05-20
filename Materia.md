@@ -450,7 +450,12 @@ Usar solo QC es hacer testing sin pensar en como solucionar los defectos del pro
 * Métricas externas: se relaciones con la forma de como se comporta el software bajo ciertas circunstancias.
 * 
 
+// continuar, video cortado 
 
+// salto a la clase del viernes 15
+
+# Análisis de algoritmos
+Un algoritmo es una serie de pasos para resolver un problema 
 
 
 
