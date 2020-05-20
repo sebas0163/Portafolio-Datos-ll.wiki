@@ -457,6 +457,33 @@ Usar solo QC es hacer testing sin pensar en como solucionar los defectos del pro
 # Análisis de algoritmos
 Un algoritmo es una serie de pasos para resolver un problema 
 
+## Algoritmos de Búsqueda
+### Búsqueda secuencial
+Es una búsqueda simple algorítmica. Es usada para la búsqueda en listas y vectores, Tiene un complejidad de O(n).
+
+Siempre se asume que un array está ordenado.
+
+### Búsqueda binaria
+* Está basado en un árbol binario.
+* Encuentra un array ordenado. 
+* Divide el array  en dos y compara <, > o =.
+* Si Array [i] = x termina. Si es menor se va hacia la izquierda y sino hacia la derecha.
+* Tiene un comportamiento O(log(n)).
+* Ejecuta el algoritmo con el subarray de la izquierda o derecha
+
+// adjuntar ejemplo código y grafico.
+
+### Busqueda interpolar
+* Basado en búsqueda binaria
+* En cada paso trata de adivinar en donde se encuentra el dato.
+* Se basa en la idea de buscar a una persona en un directorio.
+* Low es la pos 0 y high es el largo -1.
+* Complejidad de O(n).
+* El medio se calcula de la siguiente forma: (low + ((dato- array[low])*high)-low)/(array[high]-array[low]). Ahora se parte del medio.
+* Ya con el medio calculado, el nuevo low va a ser dependiendo de si se trabaja con la parte derecha o izquierda del array, si es con la izquierda sigue igual, pero si es con la derecha sería el medio +1.
+* El high se rige igual si, pero este cambia si se trabaja con la parte derecha, que sería el medio -1.
+
+
 
 
 
