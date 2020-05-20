@@ -423,13 +423,33 @@ Se puede hablar de calidad en el proceso de creación de software y y calidad en
 * En el proceso: se espera que se sigan algunos lineamientos de la mejor forma y al menor costo. El proceso es vital.
 * En el producto: se habla del tiempo de ejecución.
 
-* QA (Quality Assurance): Es el control de aseguramiento. Conjunto  de actividades para asegurar que el proceso es el adecuado y que este cumpla con sus objetivos. --------> proceso de construcción.
+* QA (Quality Assurance): Es el control de aseguramiento. Conjunto  de actividades para asegurar que el proceso es el adecuado y que este cumpla con sus objetivos en el tiempo solictado. --------> proceso de construcción.
 * QC(Quality Control): Es control de calidad. Es un conjunto de actividades diseñadas para evaluar o diseñar un producto. Se relaciona con la evaluación del producto.
 * Testing: sirve para asegurar la calidad y sirve como una medida para controlar la calidad.
 
 Son términos independientes.
 
+Usar QA permite tener procesos optimizados de software de calidad. (Se administra la calidad)
+Usar solo QC es hacer testing sin pensar en como solucionar los defectos del proceso.  (Se hacen pruebas de calidad de las salidas)
 ### Testing 
+* Es una actividad del control de calidad, pero también debe de ser ejecutada en el proceso.
+* También permite evaluar el producto en el proceso de desarrollo
+* "QA engineers" es confundido con tester, porque suena mejor.
+
+### ISO (International Standar Organization)
+* Define la calidad como el grado de satisfacción de requerimientos funcionales y no funcionales que reúnen un conjunto de características de un producto
+* Requerimientos: funcionales y no funcionales.
+* Hay muchas especificaciones/ estándares formales para calidad de software.
+
+### ISO/IEC 9126-1 Calidad de Software
+* Es generalmente el estándar más aceptado.
+* Su principal objetivo es editar los sesgos que tenemos los humanos que pueden afectar de forma adversa el desarrollo de software. Confirmation bias: es la acción de cuando un programador prueba su código y resulta que hace lo que espera ---> si yo prueba mi código voy a encontrar menos errores que cuando un externo lo haga.
+* Se dividen en: modelo de calidad, métricas internas, métricas externas y calidad en uso de métricas. Se usan en el producto, no en el proceso, pero no implica que no sean importantes para.
+* Modelos de calidad: define los atributos internos y externos.
+* Métricas internas: relacionado a estructura, arquitectura del software. Como está compuesto, clases, relación entre ellas...
+* Métricas externas: se relaciones con la forma de como se comporta el software bajo ciertas circunstancias.
+* 
+
 
 
 
