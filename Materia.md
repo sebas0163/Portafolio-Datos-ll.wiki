@@ -423,6 +423,13 @@ Se puede hablar de calidad en el proceso de creación de software y y calidad en
 * En el proceso: se espera que se sigan algunos lineamientos de la mejor forma y al menor costo. El proceso es vital.
 * En el producto: se habla del tiempo de ejecución.
 
+* QA (Quality Assurance): Es el control de aseguramiento. Conjunto  de actividades para asegurar que el proceso es el adecuado y que este cumpla con sus objetivos. --------> proceso de construcción.
+* QC(Quality Control): Es control de calidad. Es un conjunto de actividades diseñadas para evaluar o diseñar un producto. Se relaciona con la evaluación del producto.
+* Testing: sirve para asegurar la calidad y sirve como una medida para controlar la calidad.
+
+Son términos independientes.
+
+
 
 
 
