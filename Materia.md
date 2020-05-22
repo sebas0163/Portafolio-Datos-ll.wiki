@@ -534,8 +534,29 @@ Siempre se asume que un array está ordenado.
 
 ## La mejor heuristica
 * Basado en la distancia más cercana al objetivos.
-* 
 
+### A* (PathFinding)
+* Preciso
+* Rápido
+* Uno de los más utilizados en programación de juegos
+* Es extremadamente configurable a un particular tipo de juego y mapeo. ------> flexible
+
+// agregar imagen
+* Divide el área en otro tipos de figuras.
+* El punto céntrico en cada cuadrado es llamado nodo.
+* Fórmula F= G+H. -------> G es el costo de moverse de un punto al final, H (Heuristica)costo de moverse de un cuadrado a otro.
+* Se tienen dos listas, una abierta (nodos vecinos) y una cerrada (nodos visitados).
+* Dos fórmulas Manhattan y  // investigar fórmulas.
+* Se usa Manhattan para calcular los valores de H para todos los nodos
+* Se calcula H como 1 por cada cruce de fronteras hasta llegar a la meta.
+* G se debe de definir un una formula constante.
+* El costo del movimiento diagonal se calcula con pitágoras.
+* Cada nodo tiene padres, a la lista abierta se añaden todos los nodos del alrededor. Y en la cerrado donde se está.
+* F se le suma G + H, entonces se sacan los valores de F para cada nodo.
+* Se selecciona el valor más bajo de F, si coinciden en F, se elije el nodo que sigue y se añade al los visitados y se eliminan de los vecinos.
+* Los Bloques en los que no se puede caminar no se agregan a las listas.
+* Hay excepciones con los costos (investigar bien)
+// Más claro con el video min 50 lo explica más claro
 
 
 
