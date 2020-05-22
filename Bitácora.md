@@ -69,4 +69,7 @@ Clase asíncrona.
 ***
 ## Semana 7 
 ### Clase 1 20/05/20
-* Se inicia con algoritmos de búsqueda (hash,búsqueda binaria, búsqueda por interpoblación, pathfinding)
+* Se inicia con algoritmos de búsqueda (hash,búsqueda binaria, búsqueda por interpoblación, pathfinding).
+
+### Clase 2 22/05/20
+* Se continua con pathfinding A* 
