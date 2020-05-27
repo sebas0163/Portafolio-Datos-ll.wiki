@@ -73,3 +73,11 @@ Clase asíncrona.
 
 ### Clase 2 22/05/20
 * Se continua con pathfinding A* 
+* Quiz 2
+***
+
+## Semana 8 
+### Clase 1 27/05/20
+* Ejemplo del funcionamiento del algoritmo A*
+* Ejercicios
+### Clase 2 29/05/30
