@@ -556,7 +556,14 @@ Siempre se asume que un array está ordenado.
 * Se selecciona el valor más bajo de F, si coinciden en F, se elije el nodo que sigue y se añade al los visitados y se eliminan de los vecinos.
 * Los Bloques en los que no se puede caminar no se agregan a las listas.
 * Hay excepciones con los costos (investigar bien)
-// Más claro con el video min 50 lo explica más claro
+// Más claro con el video min 50 lo explica más claro y ejemplo de la clase 1 de la semana 8.
+
+* **Es un algoritmo de inteligencia artificial.**
+
+### Datos del video del algoritmo A*
+* El h puede pasar por los cuadros rojos.
+
+* Para calcular la ruta final se calcula la H con la F.
 
 
 
