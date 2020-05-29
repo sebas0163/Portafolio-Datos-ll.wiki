@@ -566,6 +566,60 @@ Siempre se asume que un array está ordenado.
 * Para calcular la ruta final se calcula la H con la F.
 
 
+# Diseño de Algoritmos 
+Un diseño es un plan o un dibujo producido para mostrar la apariencia y funciones de un objeto, antes de construirlo. Se debe conocer el propósito, la planificación o la intención detrás de un producto.
+Es un proceso que consta de varios pasos:
+* Formular el problema con mucha precisión matemática.
+* Diseñar un algoritmo para el problema, se pude reutilizar otros algoritmos. 
+* Analizar el algoritmo para confirmar que es el correcto y evaluar su eficiencia.
+
+* hay diferentes formas para evaluar la complejidad inherente de un problema y formular el algoritmo que lo va al resolver.
+* Todas las técnicas de diseño se vuelven familiares.
+* Con experiencia es posible catalogar los problemas en categorías.
+
+Técnicas para diseñar
+* Divide y vencerás
+* Backtracking
+* Programación dinámica
+* Algoritmos de heuristica (genéticos y greedy)
+* Algoritmos probabilisticos.
+
+## Divide y vencerás 
+* Divide el problema en partes pequeñas
+* Conquistar resuelve los problemas en cada parte de manera iterativa
+* Combina las soluciones en una grande.
+* Una vez no se pueda hacer el problema más pequeño, eso quiere decir que estamos en el caso base.
+* independientes subproblemas
+* Es recursivo 
+* Es muy eficiente
+* Puede ser naturalmente paralizado
+
+Ejemplo: Búsqueda binaria y mergesort, quicksort, strassen (multiplicar matrices), Karatsuba (multiplica dos numero grandes, dividiéndolos en  números pequeños y luego trabajándolos).
+
+## Backtraking 
+Propuesto por Henry Lehmer. Trata de regresar en los pasos en caso de que no se puede avanzar.
+* Es una ruta metódica para tratar carias secuencias de desiciones hasta que funciones.
+* Se puede ver las posibles soluciones como un árbol.
+* El problema consiste en pasos (nodos) y acciones (direcciones que guían a nuevos estados).
+* Si un nodo 
+* Elimina posibilidades para encontrar nuevas soluciones.
+* Encuentra todas o algunas posibles soluciones
+* El backtracking natural es recursivo
+* Prolog usa mucho este algoritmo.
+
+## Programación dinámica 
+Richard Bellman fue el creador en el 50.
+Difiere del divide y vencerás.
+* Busca una estructura ocken.
+* Busca optimizar la solución con la combinación de soluciones optimas.
+* El espacio de subproblemas es pequeño, por lo que se tiene que resolver el mismo subproblema una y otra vez.
+### Fibonacci
+
+
+
+
+
+
 
 
 
