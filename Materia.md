@@ -606,6 +606,7 @@ Propuesto por Henry Lehmer. Trata de regresar en los pasos en caso de que no se 
 * Encuentra todas o algunas posibles soluciones
 * El backtracking natural es recursivo
 * Prolog usa mucho este algoritmo.
+//complementar con videos.
 
 ## Programación dinámica 
 Richard Bellman fue el creador en el 50.
@@ -613,7 +614,23 @@ Difiere del divide y vencerás.
 * Busca una estructura ocken.
 * Busca optimizar la solución con la combinación de soluciones optimas.
 * El espacio de subproblemas es pequeño, por lo que se tiene que resolver el mismo subproblema una y otra vez.
-### Fibonacci
+
+
+## Greedy Algorithms
+
+Son algoritmos voraces, sigue un pasos sistemáticos para resolver el problema, es similar al divide y vencerás. Busca una solución a partir de problemas pequeños.
+
+Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene una solución general.
+
+### Algoritmo de la Mochila 
+* Se tiene una mochila y se puede cargar con un peso definido, pero los productos con los que se cargan tiene "precio".
+* El objetivo es llenarla lo máximo posible con las "cosas" de más valor.
+* Es un problema de optimización 
+* Puede ser minimizar el peso ganando lo máximo posible.
+
+[Video Mochila](https://www.youtube.com/watch?v=fVrPwSkSo0I)
+
+
 
 
 
