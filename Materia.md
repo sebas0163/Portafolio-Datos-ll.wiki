@@ -627,17 +627,12 @@ Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene
 * El objetivo es llenarla lo máximo posible con las "cosas" de más valor.
 * Es un problema de optimización 
 * Puede ser minimizar el peso ganando lo máximo posible.
+* Puede realizarse fraccionado (Se puede optimizar todavía más porque se puede elegir partes de algo) o con elementos completos (únicamente el elemento total).
+* En el fraccionado se averigua el valor del objeto individual y se elije el de mayor costo ----> depende del enfoque (peso o costo) y es incremental.
+* Va en orden de mayor costo al menor, en caso del enfoque con costo. 
+* Cuando ya no entra más se fracciona.
+* Se siguen dos condiciones, tomar x  o no tomar x, donde x es cada elemento.
+* En caso de elementos completos, se hace uso de la conveniencia, donde se eligen los elementos que cumplan mejor con el peso de la mochila.
+* No se puede regresar porque no es backtracking
 
 [Video Mochila](https://www.youtube.com/watch?v=fVrPwSkSo0I)
-
-
-
-
-
-
-
-
-
-
-
-
