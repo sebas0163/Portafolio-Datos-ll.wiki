@@ -620,6 +620,8 @@ Difiere del divide y vencerás.
 
 Son algoritmos voraces, sigue un pasos sistemáticos para resolver el problema, es similar al divide y vencerás. Busca una solución a partir de problemas pequeños.
 
+En el Greedy normal se parte del más grande, diferente de la programación dinámica, que se parte del más pequeño. Los items tienen que estar ordenados.
+
 Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene una solución general.
 
 ### Algoritmo de la Mochila 
@@ -636,3 +638,14 @@ Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene
 * No se puede regresar porque no es backtracking
 
 [Video Mochila](https://www.youtube.com/watch?v=fVrPwSkSo0I)
+
+### Algoritmo de la mochila por fuerza bruta
+* Se consideran todas las soluciones posibles 
+* Es costoso
+* Se puede resolver usando un árbol, donde se tienen dos estados, elegir o no elegir, al tener dos estados se usa un árbol binario.
+* Por lo que se tiene base 2 a la 3 items = 2^3, por lo que se tiene que en el nivel más bajo hay 8 hojas. Es exponencial.
+* Donde del nodo (item) se toman dos rutas, se elije o no (0,1).
+* La idea no es esta.
+* **Nota:** con el backtracking se encarga de irse devolviendo y "podando el árbol", trata de mejorarlo, pero tiene que ir por todas las rutas. ----> es una fuerza bruta
+
+//adjuntar ejemplo 
