@@ -81,3 +81,11 @@ Clase asíncrona.
 * Ejemplo del funcionamiento del algoritmo A*
 * Ejercicios
 ### Clase 2 29/05/30
+***
+## Semana 9
+### Clase 1 03/06/20
+* Clase asincrónica.
+* Algoritmo de la mochila
+### Clase 2 05/06/20
+* Greedy Algorithms
+ 
