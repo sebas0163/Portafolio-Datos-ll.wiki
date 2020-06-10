@@ -88,4 +88,10 @@ Clase asíncrona.
 * Algoritmo de la mochila
 ### Clase 2 05/06/20
 * Greedy Algorithms
+* Algoritmo de la mochila 
+***
+## Semana 10
+### Clase 1 10/06/20
+* Continuación con el algoritmo de la mochila, explicación con código
+
  
