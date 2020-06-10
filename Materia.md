@@ -654,3 +654,4 @@ Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene
 ### Explicación del código de la mochila
 * Dos for, el primero de 1 a n =====> n = filas. El segundo de 0 a c =====> c = columnas.
 * Ver el video de la clase, mejor explicado min 38
+* se elije lo que cambió con la casilla de arriba
