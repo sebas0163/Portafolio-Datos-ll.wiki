@@ -1,4 +1,4 @@
-# Administración de la memoria
+[Explicación ](https://www.youtube.com/watch?v=S0uc0LGJu-M)# Administración de la memoria
 ## Sistema Operativo
 El sistema operativo es el encargado de administrar los recursos de una máquina.
 
@@ -637,7 +637,6 @@ Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene
 * En caso de elementos completos, se hace uso de la conveniencia, donde se eligen los elementos que cumplan mejor con el peso de la mochila.
 * No se puede regresar porque no es backtracking
 
-[Video Mochila](https://www.youtube.com/watch?v=fVrPwSkSo0I)
 
 ### Algoritmo de la mochila por fuerza bruta
 * Se consideran todas las soluciones posibles 
@@ -648,4 +647,6 @@ Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene
 * La idea no es esta.
 * **Nota:** con el backtracking se encarga de irse devolviendo y "podando el árbol", trata de mejorarlo, pero tiene que ir por todas las rutas. ----> es una fuerza bruta
 
-//adjuntar ejemplo 
+[Video Mochila](https://www.youtube.com/watch?v=fVrPwSkSo0I)
+
+[Código Mochila]( https://www.geeksforgeeks.org/0-1-knapsack-problem-dp-10/)
