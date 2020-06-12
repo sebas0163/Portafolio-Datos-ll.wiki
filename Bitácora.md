@@ -94,4 +94,7 @@ Clase asíncrona.
 ### Clase 1 10/06/20
 * Continuación con el algoritmo de la mochila, explicación con código
 
+### Clase 2 12/06/20
+
+
  
