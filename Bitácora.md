@@ -95,6 +95,13 @@ Clase asíncrona.
 * Continuación con el algoritmo de la mochila, explicación con código
 
 ### Clase 2 12/06/20
+* Entrega Proyecto II
+* Quiz 5
 
+***
+## Semana 11
+### Clase 17/06/20
+* Dudas del proyecto 
+* Algoritmos Heurísticos (Genética)
 
  
