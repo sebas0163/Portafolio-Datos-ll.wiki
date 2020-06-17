@@ -668,16 +668,19 @@ Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene
 * Es un algoritmo de exploración inteligente.
 * No es completamente aleatorio, porque haca uso de la información histórica, esto estimula el proceso de selección natural.
 
-Tiene que tener definada la representacion genetica de la solucion dominante y el fitness que evalua en la funcion la solucion dominate
+Tiene que tener definida la representación genética de la solución dominante y el fitness que evalúa en la función la solución dominante
 * Célula: contiene los cromosomas 
 * Cromosoma: toda la fina de una matriz
 * Genotipo: características de una célula
 * Trait: aspecto de un individuo 
-* tiene que estar definido la representacion genetica de la solucion dominante
-* reproduccion: combinacion de genes.
+* tiene que estar definido la representación genética de la solución dominante
+* Reproducción: combinación de genes.
 * Mutaciones: cambios o errores durante la reproducción 
 * Fitness: elige al mejor individual, cuantas veces se puede reproducir antes de morir.
 * Individual: cualquier posible solución.
+* Población: grupo de todos los individuos 
+* Genoma: coleccion de lo cromosomas de todos los individuos 
+* Espacio de búsqueda: todas las posibles soluciones para un problema
 
 *Generalmente se define como un array de bits donde un cero es la ausencia de una característica y un 1 la presencia.
 * Trata de arreglar el largo de la representación
@@ -685,12 +688,46 @@ Tiene que tener definada la representacion genetica de la solucion dominante y e
 ### Pasos para la creación del algoritmo genético y como funciona 
 **Pasos**
 * Se define el código de la solución
+* Se define los pramaetros del algoritmo
+* Se crea la población inicial.
+* Se mide el fitness de los individuao para escoger a los mejores
+* Se seleccionan los padres
+* Se reproducen los padres
+* Se crea una nueva población
+* Se vuelve a medir el fitness
 
 **Como funciona**
 
 Con el algoritmo de la mochila. 
-
+* **Paso 1:**
 * Se define un numero de aleatorio para hacer las las filas (población de cromosomas) de características, es decir las combinaciones, todo con 1 y 0.
 * La combinación puede exceder la capacidad de la mochila. 
+* Ejemplo: the quick brown fox jum over the lazy dog.
+* ** Paso 2:**
+* Se establece el tamaño de un gen, la taza de mutación, el método de mutación, el método de selección, la condición de parada...
+* **Paso 3: **
+* Se genera la población y se hacen mezclas 
+
+* **Paso 4:**
+* Con el peso y el valor de cada gen se determina el máximo valor con el máximo peso que puede tener la "mochila"
+* Se eligen los que valgan más, según porcentaje definido.
+
+* **Paso 5:**
+* Se seleccionan los padres con base a su fitness, pero también se seleccionan otros métodos. 
+* Se puede hacer una ruleta, donde se le asigna un espacio a cada padre de acuerdo a su fitness.
+* Los fitness más grandes le dan mayor espacio en la ruleta al individuo.
+* Steady state: remplaza los individuos más débiles por los nuevos descendientes, esto por porcentajes 
+* Se puede definir como uno quiere la selección de los individuos
+
+* **Paso 6:**
+* Se puede usar crossover, que es seleccionar los algunos genes y unirlos con los del otro padre.
+ // adjuntar tipos de cruse (uniforme , two halfs, half)
+
+* Antes durante o después del cruce se pueden cambiar los individuos.
+
+* ** Paso 8:**
+* Se verifica si hay un individuo que soluciones el problema, en caso de que no se vuelve a hacer un cruce.
+* Se puede parar el algoritmo después de tantas iteraciones.
+
 
 
