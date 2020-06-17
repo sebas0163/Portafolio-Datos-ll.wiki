@@ -655,3 +655,42 @@ Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene
 * Dos for, el primero de 1 a n =====> n = filas. El segundo de 0 a c =====> c = columnas.
 * Ver el video de la clase, mejor explicado min 38
 * se elije lo que cambió con la casilla de arriba
+
+## Algoritmos Heurísticos
+* Son algoritmos que buscan soluciones que están muy cerca de la optima
+* Algunos escenarios con buena precisión sacrifican el desarrollo
+
+### Algoritmos Heurísticos 
+* Están inspirados en los procesos evolutivos.
+* En los 50 se investigan los procesos evolutivos para desarrollar tecnología (seleccion natural, herencia genética y mutaciones)
+* Charles Darwin, holland
+* Es adaptativa por sus iteraciones, son x iteraciones para poder llegar a la soluciones optimas.
+* Es un algoritmo de exploración inteligente.
+* No es completamente aleatorio, porque haca uso de la información histórica, esto estimula el proceso de selección natural.
+
+Tiene que tener definada la representacion genetica de la solucion dominante y el fitness que evalua en la funcion la solucion dominate
+* Célula: contiene los cromosomas 
+* Cromosoma: toda la fina de una matriz
+* Genotipo: características de una célula
+* Trait: aspecto de un individuo 
+* tiene que estar definido la representacion genetica de la solucion dominante
+* reproduccion: combinacion de genes.
+* Mutaciones: cambios o errores durante la reproducción 
+* Fitness: elige al mejor individual, cuantas veces se puede reproducir antes de morir.
+* Individual: cualquier posible solución.
+
+*Generalmente se define como un array de bits donde un cero es la ausencia de una característica y un 1 la presencia.
+* Trata de arreglar el largo de la representación
+
+### Pasos para la creación del algoritmo genético y como funciona 
+**Pasos**
+* Se define el código de la solución
+
+**Como funciona**
+
+Con el algoritmo de la mochila. 
+
+* Se define un numero de aleatorio para hacer las las filas (población de cromosomas) de características, es decir las combinaciones, todo con 1 y 0.
+* La combinación puede exceder la capacidad de la mochila. 
+
+
