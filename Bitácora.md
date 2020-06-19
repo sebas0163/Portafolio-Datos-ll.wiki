@@ -103,5 +103,7 @@ Clase asíncrona.
 ### Clase 17/06/20
 * Dudas del proyecto 
 * Algoritmos Heurísticos (Genética)
+### Clase 2 19/06/20
+* Análisis del algoritmo de las reinas por backtracking 
 
  
