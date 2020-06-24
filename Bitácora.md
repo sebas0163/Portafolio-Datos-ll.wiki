@@ -100,10 +100,19 @@ Clase asíncrona.
 
 ***
 ## Semana 11
-### Clase 17/06/20
+### Clase 1 17/06/20
 * Dudas del proyecto 
 * Algoritmos Heurísticos (Genética)
 ### Clase 2 19/06/20
 * Análisis del algoritmo de las reinas por backtracking 
+
+***
+## Semana 12
+### Clase 1 24/06/20
+* Aplicaciones de algoritmos genéticos 
+* Algoritimos Probabilísticos
+* Se retoma Algoritmos Greedy
+* Algoritmo de Dijkstra
+* Geek corner
 
  
