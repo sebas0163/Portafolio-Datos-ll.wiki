@@ -615,8 +615,11 @@ Difiere del divide y vencerás.
 * Busca optimizar la solución con la combinación de soluciones optimas.
 * El espacio de subproblemas es pequeño, por lo que se tiene que resolver el mismo subproblema una y otra vez.
 
+## Algoritmos Heurísticos
+* Son algoritmos que buscan soluciones que están muy cerca de la optima
+* Algunos escenarios con buena precisión sacrifican el desarrollo
 
-## Greedy Algorithms
+### Greedy Algorithms
 
 Son algoritmos voraces, sigue un pasos sistemáticos para resolver el problema, es similar al divide y vencerás. Busca una solución a partir de problemas pequeños.
 
@@ -624,6 +627,9 @@ En el Greedy normal se parte del más grande, diferente de la programación din�
 
 Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene una solución general.
 
+Construye una solución en pequeños pasos, escogiendo que hacer en cada paso. Siempre pensando lo mejor que se puede escoger en el momento. Tiene varias funciones (investigar).
+
+Es relativamente rápido, la solución optima depende de la heuristica, muchas veces no la encuentra 
 ### Algoritmo de la Mochila 
 * Se tiene una mochila y se puede cargar con un peso definido, pero los productos con los que se cargan tiene "precio".
 * El objetivo es llenarla lo máximo posible con las "cosas" de más valor.
@@ -656,17 +662,22 @@ Se empieza de menor a mayor. Se juntan las mini-soluciones y al hacerlo se tiene
 * Ver el video de la clase, mejor explicado min 38
 * se elije lo que cambió con la casilla de arriba
 
-## Algoritmos Heurísticos
-* Son algoritmos que buscan soluciones que están muy cerca de la optima
-* Algunos escenarios con buena precisión sacrifican el desarrollo
+### Algoritmo de Dijkstra
+* Partiendo de la posición de donde está busca una solución, no explora todo el espacio 
+* Elije la mejor solución inmediata, no la global.
 
-### Algoritmos Heurísticos 
+
+### Algoritmos Genéticos
+ 
 * Están inspirados en los procesos evolutivos.
 * En los 50 se investigan los procesos evolutivos para desarrollar tecnología (seleccion natural, herencia genética y mutaciones)
 * Charles Darwin, holland
 * Es adaptativa por sus iteraciones, son x iteraciones para poder llegar a la soluciones optimas.
-* Es un algoritmo de exploración inteligente.
+* Es un algoritmo de exploración inteligente y búsqueda aleatoria usada para resolver problemas de optimización.
 * No es completamente aleatorio, porque haca uso de la información histórica, esto estimula el proceso de selección natural.
+* En un programa el cliente no ejecuta el algoritmo, sino que se  incorpora  la solución de este en la aplicación del cliente.
+
+
 
 Tiene que tener definida la representación genética de la solución dominante y el fitness que evalúa en la función la solución dominante
 * Célula: contiene los cromosomas 
@@ -682,8 +693,12 @@ Tiene que tener definida la representación genética de la solución dominante 
 * Genoma: coleccion de lo cromosomas de todos los individuos 
 * Espacio de búsqueda: todas las posibles soluciones para un problema
 
-*Generalmente se define como un array de bits donde un cero es la ausencia de una característica y un 1 la presencia.
+*Generalmente se define como un array de bits de longitud fija  donde un cero es la ausencia de una característica y un 1 la presencia.
 * Trata de arreglar el largo de la representación
+*No desperdicia espacio 
+* Un cruce puede tener diferentes formas de hacerlos
+* Mutación es variar los bits
+* Inversión es mover bits o cambiar.
 
 ### Pasos para la creación del algoritmo genético y como funciona 
 **Pasos**
@@ -721,13 +736,68 @@ Con el algoritmo de la mochila.
 
 * **Paso 6:**
 * Se puede usar crossover, que es seleccionar los algunos genes y unirlos con los del otro padre.
- // adjuntar tipos de cruse (uniforme , two halfs, half)
+ // adjuntar tipos de cruce (uniforme , two halfs, half)
 
 * Antes durante o después del cruce se pueden cambiar los individuos.
 
 * ** Paso 8:**
 * Se verifica si hay un individuo que soluciones el problema, en caso de que no se vuelve a hacer un cruce.
 * Se puede parar el algoritmo después de tantas iteraciones.
+
+### Aplicaciones de los Algoritmos Genéticos
+* Para problemas de clasificación  (no reconoce patrones)
+* Se usan para reconocer espacios
+* Busca la mejor combinación de parámetros para resolver un problema
+* Optimizaciones, medicina, economía, crear redes neuronales, paralelizan, procesamiento de imágenes, programación de horarios...
+* Especifica: usarlos para crear programas ----> programación genética. Es diferente a algoritmos genéticos ya que la primera es una aplicación de estos.
+* Diferentes paradigmas: arboles, grafos, evolución gramatical
+
+### Algoritmos Probabilísticos 
+* Usa números aleatorios para decidir que hacer 
+* El comportamiento puede variar en cada ejecución
+* **Probabilítico vs Determinístico**
+ * ** Probabilístico :** puede encontrar diferentes soluciones, pero no puede ser certera la solución, la probabilidad es muy bajo
+
+Incluso si el algoritmo es determinístico la solución no es 100% precisa, esto por que se produce un aproximada solución, el hardware falla 
+
+* Las Vegas: siempre encuentra el resultado correcto, y sino manda un error
+*Monte carlo: producen resultados correctos con alguna probabilidad 
+
+* Ejemplo: Hasing, sorting, searching, load balancing, arboles de expansión mínima , shortest path.
+
+## Geek Corner 
+La diferencia entre una pagina web y una aplicación web es que la pagina muestra información, mientras la aplicación permite ejecutar acciones. La app  tiene una base de datos y sus componentes son: interfaz(cliente), servidor(lógica), base da datos, comunicación
+
+Varias arquitectura: cliente-servidor, procesamiento distribuido.
+
+### **¿Qué es Ajax?**
+Es JavaScript y XML asíncrono, donde busca presentar información de la manera más rápida. No espera a que una instrucción se cumpla, continua.
+
+Permite que el cliente pueda seguir con su actividad en lo que se procesa su respuesta.
+
+### ¿Web Server, tooljkits, frameWorks, Web aplication server  ?
+* Toolkits: herramientas o colección de bibliotecas que contiene un conjunto de elementos.
+* FrameWorks: contenedores para trabajar
+* Web Server: servidor donde se puede alojar contenido web (css, html,xml...), aloja contenido html y lo ejecuta el cliente como http, paginas estáticas.
+* Aplication server: orientado al desarrollo de aplicaciones, se enfoca a alojar código que se puede ejecutar en diferentes lenguajes. 
+
+
+Una pagina web es una pagina que puede ser accesada por medio del world wide web. Una pagina web puede ser escrita en JS, html, XMl. El navegador lo parsea y lo muestra.
+
+El contenido estático es aquel que no está conectado a base de datos y los elementos son muy básicos. Las pa´ginas dinámicas pueden cambiar el contenido mediante lógica y el srvidor no por el cliente.
+
+
+Una aplicación web es un software que corre en un browser.
+
+Para correr un aplicación se necesitan un browser un bd service aplicatio server y web server.
+
+// adjuntar diagrama 
+
+* Backend: procesamiento de datos, lado del servidor
+* Frontend: lo que se le muestra al cliente 
+
+
+
 
 
 
