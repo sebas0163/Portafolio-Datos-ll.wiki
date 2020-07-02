@@ -115,4 +115,11 @@ Clase asíncrona.
 * Algoritmo de Dijkstra
 * Geek corner
 
+### Clase 2 26/06/20
+
+
+***
+## Semana 13 01/07/20
+* Quiz 5 y 6
+
  
