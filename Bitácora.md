@@ -119,7 +119,20 @@ Clase asíncrona.
 
 
 ***
-## Semana 13 01/07/20
+## Semana 13 
+### Clase 01/07/20
 * Quiz 5 y 6
+
+### Clase 03/07/20
+* Clase Asincrona 
+
+***
+## Semana 14 
+### Clase 15/07/20
+* Se define la fecha y hora de la cita de revisión del proyecto 2.
+* Se establece la entrega de la tarea 3 y 4.
+* Algoritmos de compresión
+* Código de Huffman 
+
 
  
