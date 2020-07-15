@@ -796,8 +796,36 @@ Para correr un aplicación se necesitan un browser un bd service aplicatio serve
 * Backend: procesamiento de datos, lado del servidor
 * Frontend: lo que se le muestra al cliente 
 
+# Algoritmo de Compresión
+
+* ** Tipos de compresión:** lossless compression (reduce las redundancias, pero no se pierde información), lossy compression (elimina información innecesaria), arithmetic coding (codifica todo el mensaje en un número simple).
+
+* **Nota:** Cuando se digitaliza algunos datos se pierde información.
+
+La compresión no siempre es recomendable, en un video si se acepta cierta compresión y en una llamada, depende del contexto. 
+
+### Lossy Compresion 
+* Se pierde información
+* La secuencia original no puede ser regenerada de la secuencia comprimida.
+* Puede usar compresiones inexactas para representar el contenido, pero una buena compresión llega a pasar desapercibida.
+* Es la más utilizada para archivos de audio, video e imágenes, en especial en medios de streaming (se pierde un poco la calidad del dato).
+
+### Lossless Compression
+
+* Se reducen los bit identificando y eliminadno redundancias
+* Algoritmos: huffman code, LZ77, LZ78, LZW
 
 
+### Código de Huffman
+* Su idea es asignar códigos binarios lo más cortos posibles a los símbolos que ocurren con más frecuencia 
+* Aplicaciones: jpg, png
+* Ver pasos en el video.
+// adjuntar video
+
+
+* Los códigos se guardan para que el descompresor pueda reconstruir los datos.
+* Los bits viene seguidos.
+* Cuando el proceso alcanza una hoja el decompresor encuentra el valor original y devuelve el valor del símbolo, posterior se devuelve a la hoja
 
 
 
