@@ -825,7 +825,8 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 
 * Los códigos se guardan para que el descompresor pueda reconstruir los datos.
 * Los bits viene seguidos.
-* Cuando el proceso alcanza una hoja el decompresor encuentra el valor original y devuelve el valor del símbolo, posterior se devuelve a la hoja
+* Cuando el proceso alcanza una hoja el descompresor encuentra el valor original y devuelve el valor del símbolo, posterior se devuelve a la hoja
+
 
 
 
