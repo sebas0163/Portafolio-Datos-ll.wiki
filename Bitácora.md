@@ -134,5 +134,8 @@ Clase asíncrona.
 * Algoritmos de compresión
 * Código de Huffman 
 
+### Clase 17/07/20
+* Ejercicios Código de Huffman
+
 
  
