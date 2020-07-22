@@ -826,7 +826,20 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * Los códigos se guardan para que el descompresor pueda reconstruir los datos.
 * Los bits viene seguidos.
 * Cuando el proceso alcanza una hoja el descompresor encuentra el valor original y devuelve el valor del símbolo, posterior se devuelve a la hoja
+* La cantidad de nodos por crear son 2*(n-1) con n el numero de letras y nodos padre son (2*n)-(2)
 
+### Algoritmo LZ77
+* Basado en ventana corrediza. 
+* Desarrolado por Lempel y Ziv en 1977 también  fue llamado LZ1.
+* Se tiene el texto y este va netrando en una ventana.
+* La ventana tienen dos partes el buffer y la parte analítica del texto.
+* Busca patrones o repeticiones.
+* Se asigna un tamaño al buff de búsqueda, al buff de datos y a la ventana (buff búsqueda + buff datos).
+* Se toma la primera letra del buff de datos y busca en el buff de búsqueda si aparece, sino está se añade una tupla al buff parindicar la cantidad de rep y la distancia.
+* El offset es cuantos elementos de distancia está una repetición de otra.
+* Si el elemento se encuentra en el buff de búsqueda se añade una repetición en la búsqueda e inmediatamente se añade al buff de búsqueda el elemento siguiente esto sino coincide la repeticón con el buff de datos.
+* La tripleta marca la pos de la aparición, las casillas en que se desplaza tomando datos y finalmente el carácter que sigue.
+* Se realiza una comparación con el carácter que sigue y si coinciden se va tomando el patrón en posiciones. 
 
 
 
