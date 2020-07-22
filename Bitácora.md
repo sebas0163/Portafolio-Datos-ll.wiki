@@ -136,6 +136,12 @@ Clase asíncrona.
 
 ### Clase 17/07/20
 * Ejercicios Código de Huffman
+* Especificación Proyecto 3.
+
+***
+## Semana 15
+### Clase 15/07/20
+* LZ77 ejecución 
 
 
  
