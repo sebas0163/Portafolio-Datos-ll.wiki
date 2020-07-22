@@ -1,4 +1,5 @@
-[Explicación ](https://www.youtube.com/watch?v=S0uc0LGJu-M)# Administración de la memoria
+[Explicación ](https://www.youtube.com/watch?v=S0uc0LGJu-M)
+# Administración de la memoria
 ## Sistema Operativo
 El sistema operativo es el encargado de administrar los recursos de una máquina.
 
