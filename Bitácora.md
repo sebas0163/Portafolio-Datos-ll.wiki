@@ -140,8 +140,12 @@ Clase asíncrona.
 
 ***
 ## Semana 15
-### Clase 15/07/20
+### Clase 1 15/07/20
 * LZ77 ejecución 
+
+### Clase 2 27/07/20
+* Lz78 ejecución
+* Quiz 8
 
 
  
