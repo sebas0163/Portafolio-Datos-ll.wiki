@@ -842,5 +842,13 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * La tripleta marca la pos de la aparición, las casillas en que se desplaza tomando datos y finalmente el carácter que sigue.
 * Se realiza una comparación con el carácter que sigue y si coinciden se va tomando el patrón en posiciones. 
 
+### Algoritmo LZ78 
+* Se inicia con output vacío  y el index en 0.
+* Se va aumentando el index según la entrada de datos.
+* Va consultando si se encuentra cierta concatenación en las revisiones anteriores 
+* Fue desarrollado en 78, también llamado LZ2.
+* No se compone de la ventana y está compuesto por un diccionario segun el patron de las apariciones.
+* El árbol se va construyendo según las concatenaciones.
+
 
 
