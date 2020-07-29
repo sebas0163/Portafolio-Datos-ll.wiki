@@ -850,5 +850,13 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * No se compone de la ventana y está compuesto por un diccionario segun el patron de las apariciones.
 * El árbol se va construyendo según las concatenaciones.
 
+### Algoritmo LZW 
+* Se toma el diccionario con sus valores, que es su posición .
+* Se van  buscando subcadenas y se van juntando.
+* Se pueden generar valores que extra que no se usan. 
+// Buscar video 
+
+
+
 
 
