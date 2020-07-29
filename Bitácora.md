@@ -147,5 +147,12 @@ Clase asíncrona.
 * Lz78 ejecución
 * Quiz 8
 
+***
+## Semana 16
+### Clase 1 29/07/20
+* Algoritmo LZW Ejemplo 
+* Se establece fecha para la examen
+* Quiz 9 
+
 
  
