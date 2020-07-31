@@ -785,7 +785,7 @@ Permite que el cliente pueda seguir con su actividad en lo que se procesa su res
 
 Una pagina web es una pagina que puede ser accesada por medio del world wide web. Una pagina web puede ser escrita en JS, html, XMl. El navegador lo parsea y lo muestra.
 
-El contenido estático es aquel que no está conectado a base de datos y los elementos son muy básicos. Las pa´ginas dinámicas pueden cambiar el contenido mediante lógica y el srvidor no por el cliente.
+El contenido estático es aquel que no está conectado a base de datos y los elementos son muy básicos. Las paginas dinámicas pueden cambiar el contenido mediante lógica y el servidor no por el cliente.
 
 
 Una aplicación web es un software que corre en un browser.
@@ -797,7 +797,7 @@ Para correr un aplicación se necesitan un browser un bd service aplicatio serve
 * Backend: procesamiento de datos, lado del servidor
 * Frontend: lo que se le muestra al cliente 
 
-# Algoritmo de Compresión
+# Algoritmos de Compresión
 
 * ** Tipos de compresión:** lossless compression (reduce las redundancias, pero no se pierde información), lossy compression (elimina información innecesaria), arithmetic coding (codifica todo el mensaje en un número simple).
 
@@ -805,19 +805,19 @@ Para correr un aplicación se necesitan un browser un bd service aplicatio serve
 
 La compresión no siempre es recomendable, en un video si se acepta cierta compresión y en una llamada, depende del contexto. 
 
-### Lossy Compresion 
+## Lossy Compresion 
 * Se pierde información
 * La secuencia original no puede ser regenerada de la secuencia comprimida.
 * Puede usar compresiones inexactas para representar el contenido, pero una buena compresión llega a pasar desapercibida.
 * Es la más utilizada para archivos de audio, video e imágenes, en especial en medios de streaming (se pierde un poco la calidad del dato).
 
-### Lossless Compression
+## Lossless Compression
 
 * Se reducen los bit identificando y eliminadno redundancias
 * Algoritmos: huffman code, LZ77, LZ78, LZW
 
 
-### Código de Huffman
+## Código de Huffman
 * Su idea es asignar códigos binarios lo más cortos posibles a los símbolos que ocurren con más frecuencia 
 * Aplicaciones: jpg, png
 * Ver pasos en el video.
@@ -829,20 +829,20 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * Cuando el proceso alcanza una hoja el descompresor encuentra el valor original y devuelve el valor del símbolo, posterior se devuelve a la hoja
 * La cantidad de nodos por crear son 2*(n-1) con n el numero de letras y nodos padre son (2*n)-(2)
 
-### Algoritmo LZ77
+## Algoritmo LZ77
 * Basado en ventana corrediza. 
 * Desarrolado por Lempel y Ziv en 1977 también  fue llamado LZ1.
 * Se tiene el texto y este va netrando en una ventana.
 * La ventana tienen dos partes el buffer y la parte analítica del texto.
 * Busca patrones o repeticiones.
 * Se asigna un tamaño al buff de búsqueda, al buff de datos y a la ventana (buff búsqueda + buff datos).
-* Se toma la primera letra del buff de datos y busca en el buff de búsqueda si aparece, sino está se añade una tupla al buff parindicar la cantidad de rep y la distancia.
+* Se toma la primera letra del buff de datos y busca en el buff de búsqueda si aparece, sino está se añade una tupla al buff para indicar la cantidad de repeticiones y la distancia.
 * El offset es cuantos elementos de distancia está una repetición de otra.
-* Si el elemento se encuentra en el buff de búsqueda se añade una repetición en la búsqueda e inmediatamente se añade al buff de búsqueda el elemento siguiente esto sino coincide la repeticón con el buff de datos.
+* Si el elemento se encuentra en el buff de búsqueda se añade una repetición en la búsqueda e inmediatamente se añade al buff de búsqueda el elemento siguiente esto sino coincide la repetición con el buff de datos.
 * La tripleta marca la pos de la aparición, las casillas en que se desplaza tomando datos y finalmente el carácter que sigue.
 * Se realiza una comparación con el carácter que sigue y si coinciden se va tomando el patrón en posiciones. 
 
-### Algoritmo LZ78 
+## Algoritmo LZ78 
 * Se inicia con output vacío  y el index en 0.
 * Se va aumentando el index según la entrada de datos.
 * Va consultando si se encuentra cierta concatenación en las revisiones anteriores 
@@ -850,11 +850,34 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * No se compone de la ventana y está compuesto por un diccionario segun el patron de las apariciones.
 * El árbol se va construyendo según las concatenaciones.
 
-### Algoritmo LZW 
+## Algoritmo LZW 
 * Se toma el diccionario con sus valores, que es su posición .
 * Se van  buscando subcadenas y se van juntando.
 * Se pueden generar valores que extra que no se usan. 
 // Buscar video 
+
+## Codificación Aritmética 
+Algoritmo común que se usa en los tipos de compresiones.
+* Hace uso de probabilidades 
+* Los símbolos que aparecen más tienen menos bits que los que aparecen menos.
+* La división del intervalo está basada en porcentajes según la aparición del símbolo 
+### Ventajas
+* Convierte la cadena en una entrada de punto flotante con un rango de  0 a 1. 
+* El punto inicial es en 0 y el final en 1. 
+* El intervalo es dividido en subintervalos. 
+* Cada intervalo corresponde a un símbolo. 
+
+### Fórmulas para los límites del algoritmo
+* **Superiores:**   AI +(AS-AI)*NS
+* **Inferiores:**   AI +(AS-AI)*NI
+* Con AI como antiguo inferior, AS antiguo superior, NI nuevo inferior y NS nuevo superior. 
+// Añadir video porque sea tonto 
+
+# Base de Datos
+Permite el almacenamiento de datos. Se dividen en varias (Centralizadas, Distribuidas, Personales, End-User, comerciales, opcionales, rotacional, nube, de grafos, Orientada a a objetos)
+
+Las filas son llamadas **registros** y las columnas **campos**
+
 
 
 
