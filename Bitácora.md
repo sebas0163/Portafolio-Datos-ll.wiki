@@ -154,5 +154,9 @@ Clase asíncrona.
 * Se establece fecha para la examen
 * Quiz 9 
 
+### Clase 2 31/07/20
+* Temas para el examen 8/08/20 (Prestaciones 5 6 7) y bases de datos
+* Codificación Aritmética
+* Quiz extra para miércoles 5 de Agosto
 
  
