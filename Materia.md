@@ -878,6 +878,12 @@ Permite el almacenamiento de datos. Se dividen en varias (Centralizadas, Distrib
 
 Las filas son llamadas **registros** y las columnas **campos**
 
+### Operaciones comunes
+* Leer registros, crear registros, borrar y actualizar (CRUD)
+* SQL structure query lenguage 
+* Insert, delete, select, update.
+
+
 
 
 
