@@ -21,9 +21,6 @@ El sistema operativo posee un API que ayuda a manejar recursos abstractos y tien
 * Re-localización dinámica: si el programa crece, busca espacio.
 * Swapping for multiprogram:
 
-// clase a la que falté.
-
-
 Continuación
 # Heap y Stack
 
@@ -593,7 +590,7 @@ Técnicas para diseñar
 * independientes subproblemas
 * Es recursivo 
 * Es muy eficiente
-* Puede ser naturalmente paralizado
+* Puede ser naturalmente pararelizado
 
 Ejemplo: Búsqueda binaria y mergesort, quicksort, strassen (multiplicar matrices), Karatsuba (multiplica dos numero grandes, dividiéndolos en  números pequeños y luego trabajándolos).
 
