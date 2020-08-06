@@ -592,6 +592,12 @@ Técnicas para diseñar
 * Es muy eficiente
 * Puede ser naturalmente paralelizado
 
+### Ventajas
+Es limpio, elegante, robusto, fácil de debuguear
+
+### Desventajas 
+Toma más tiempo de ejecución que las iterativas y tiene una complejidad asociada al stack
+
 Ejemplo: Búsqueda binaria y mergesort, quicksort, strassen (multiplicar matrices), Karatsuba (multiplica dos numero grandes, dividiéndolos en  números pequeños y luego trabajándolos).
 
 ## Backtraking 
