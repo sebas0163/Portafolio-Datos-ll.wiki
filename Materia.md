@@ -723,9 +723,9 @@ Con el algoritmo de la mochila.
 * Se define un numero de aleatorio para hacer las las filas (población de cromosomas) de características, es decir las combinaciones, todo con 1 y 0.
 * La combinación puede exceder la capacidad de la mochila. 
 * Ejemplo: the quick brown fox jum over the lazy dog.
-* ** Paso 2:**
+* **Paso 2:**
 * Se establece el tamaño de un gen, la taza de mutación, el método de mutación, el método de selección, la condición de parada...
-* **Paso 3: **
+* **Paso 3:**
 * Se genera la población y se hacen mezclas 
 
 * **Paso 4:**
@@ -748,6 +748,8 @@ Con el algoritmo de la mochila.
 * ** Paso 8:**
 * Se verifica si hay un individuo que soluciones el problema, en caso de que no se vuelve a hacer un cruce.
 * Se puede parar el algoritmo después de tantas iteraciones.
+
+[Video  Mochila gene](https://www.youtube.com/watch?v=86DaXndBVI4)
 
 ### Aplicaciones de los Algoritmos Genéticos
 * Para problemas de clasificación  (no reconoce patrones)
