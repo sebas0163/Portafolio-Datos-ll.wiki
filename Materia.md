@@ -590,7 +590,7 @@ Técnicas para diseñar
 * independientes subproblemas
 * Es recursivo 
 * Es muy eficiente
-* Puede ser naturalmente pararelizado
+* Puede ser naturalmente paralelizado
 
 Ejemplo: Búsqueda binaria y mergesort, quicksort, strassen (multiplicar matrices), Karatsuba (multiplica dos numero grandes, dividiéndolos en  números pequeños y luego trabajándolos).
 
