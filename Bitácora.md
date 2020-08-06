@@ -81,6 +81,7 @@ Clase asíncrona.
 * Ejemplo del funcionamiento del algoritmo A*
 * Ejercicios
 ### Clase 2 29/05/30
+* Diseño de algoritmos 
 ***
 ## Semana 9
 ### Clase 1 03/06/20
@@ -116,25 +117,26 @@ Clase asíncrona.
 * Geek corner
 
 ### Clase 2 26/06/20
+* Clase asincrónica
 
 
 ***
 ## Semana 13 
-### Clase 01/07/20
+### Clase 2 01/07/20
 * Quiz 5 y 6
 
-### Clase 03/07/20
+### Clase 1 03/07/20
 * Clase Asincrona 
 
 ***
 ## Semana 14 
-### Clase 15/07/20
+### Clase 1 15/07/20
 * Se define la fecha y hora de la cita de revisión del proyecto 2.
 * Se establece la entrega de la tarea 3 y 4.
 * Algoritmos de compresión
 * Código de Huffman 
 
-### Clase 17/07/20
+### Clase 2 17/07/20
 * Ejercicios Código de Huffman
 * Especificación Proyecto 3.
 
