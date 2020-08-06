@@ -602,7 +602,7 @@ Ejemplo: Búsqueda binaria y mergesort, quicksort, strassen (multiplicar matrice
 
 ## Backtraking 
 Propuesto por Henry Lehmer. Trata de regresar en los pasos en caso de que no se puede avanzar.
-* Es una ruta metódica para tratar carias secuencias de desiciones hasta que funciones.
+* Es una ruta metódica para tratar varias secuencias de decisiones hasta que funciones.
 * Se puede ver las posibles soluciones como un árbol.
 * El problema consiste en pasos (nodos) y acciones (direcciones que guían a nuevos estados).
 * Si un nodo 
@@ -610,7 +610,8 @@ Propuesto por Henry Lehmer. Trata de regresar en los pasos en caso de que no se 
 * Encuentra todas o algunas posibles soluciones
 * El backtracking natural es recursivo
 * Prolog usa mucho este algoritmo.
-//complementar con videos.
+
+[N reinas](https://www.youtube.com/watch?v=XQYGwKiqV3Y)
 
 ## Programación dinámica 
 Richard Bellman fue el creador en el 50.
