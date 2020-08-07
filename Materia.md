@@ -763,12 +763,12 @@ Con el algoritmo de la mochila.
 * Usa números aleatorios para decidir que hacer 
 * El comportamiento puede variar en cada ejecución
 * **Probabilítico vs Determinístico**
- * ** Probabilístico :** puede encontrar diferentes soluciones, pero no puede ser certera la solución, la probabilidad es muy bajo
+ * **Probabilístico:** puede encontrar diferentes soluciones, pero no puede ser certera la solución, la probabilidad es muy bajo
 
 Incluso si el algoritmo es determinístico la solución no es 100% precisa, esto por que se produce un aproximada solución, el hardware falla 
 
 * Las Vegas: siempre encuentra el resultado correcto, y sino manda un error
-*Monte carlo: producen resultados correctos con alguna probabilidad 
+* Monte carlo: producen resultados correctos con alguna probabilidad 
 
 * Ejemplo: Hasing, sorting, searching, load balancing, arboles de expansión mínima , shortest path.
 
