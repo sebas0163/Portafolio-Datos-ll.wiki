@@ -807,7 +807,7 @@ Para correr un aplicación se necesitan un browser un bd service aplicatio serve
 
 # Algoritmos de Compresión
 
-* ** Tipos de compresión:** lossless compression (reduce las redundancias, pero no se pierde información), lossy compression (elimina información innecesaria), arithmetic coding (codifica todo el mensaje en un número simple).
+* **Tipos de compresión:** lossless compression (reduce las redundancias, pero no se pierde información), lossy compression (elimina información innecesaria), arithmetic coding (codifica todo el mensaje en un número simple).
 
 * **Nota:** Cuando se digitaliza algunos datos se pierde información.
 
