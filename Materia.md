@@ -51,7 +51,7 @@ Si la memoria se encuentra fragmentada la reasignación que hace el sitema opera
 # Punteros 
 Apuntan a la memoria, son una referencia a la parte de la memoria donde se guarda la información.
 
-//adjuntar ejemplo
+
 
 Solo con ellos se puede manipular la memoria, en c. El nombre de la variable es el identificador de la posición de la memoria. Guarda una referencia.
 
@@ -413,8 +413,6 @@ Están relacionados con los algoritmos y la asignación de responsabilidades de 
 2. No se sabe de la presencia de los observadores ni el costo del cambio en todo el sistema.
 3. Es difícil que los observadores sepan que cambió. 
 
-// Cadena de responsabilidad.
-
 # Calidad de Software
 Se puede hablar de calidad en el proceso de creación de software y y calidad en el producto. El objetivo de la calidad de software es que el cliente reciba lo que espera.
 
@@ -446,11 +444,6 @@ Usar solo QC es hacer testing sin pensar en como solucionar los defectos del pro
 * Modelos de calidad: define los atributos internos y externos.
 * Métricas internas: relacionado a estructura, arquitectura del software. Como está compuesto, clases, relación entre ellas...
 * Métricas externas: se relaciones con la forma de como se comporta el software bajo ciertas circunstancias.
-* 
-
-// continuar, video cortado 
-
-// salto a la clase del viernes 15
 
 # Análisis de algoritmos
 Un algoritmo es una serie de pasos para resolver un problema 
@@ -469,7 +462,6 @@ Siempre se asume que un array está ordenado.
 * Tiene un comportamiento O(log(n)).
 * Ejecuta el algoritmo con el subarray de la izquierda o derecha
 
-// adjuntar ejemplo código y grafico.
 
 ### Busqueda interpolar
 * Basado en búsqueda binaria
@@ -501,8 +493,6 @@ Siempre se asume que un array está ordenado.
 * **Problema 2** es que un indice está vacío y otro está muy lleno, lo cual es muy difícil de buscar. --------> se pueden combinar algoritmos con estructuras.
 * **Problema 3**: tablas de hash pequeñas y con muchos valores por ser ordenados. Puede ser ventaja y desventaja. ------> la idea del hash es acceder de forma directa. 
 * Las colisiones son muy costosas.
-* **Lidiar con las colisiones**: 
-// adjuntar ejemplos de cada función
 
 ## Pathfinding
 * Busca la ruta más corta (en tiempo o costo) entre dos datos entre dos datos.
@@ -515,8 +505,6 @@ Siempre se asume que un array está ordenado.
 * **Random bouncing**: hay obstáculos, se toma el camino más fácil aleatoriamente, es sencillo, pero puede ser costos.
 * Object Tracing: si usted sigue el muro a la derecha o a la ziquierda, este se sigue. Básicamente es ir directamente a la meta y cuando se encuentre un muro se va "pegado" a la pared, evada el obstaculo hasta que se pueda llegar a la méta.
 
-// añadir ejemplos del juego
-
 ## Bread-firsth Search:
 * Basado en grafos de búsqueda.
 * Se usa cola para esta búsqueda.
@@ -524,11 +512,7 @@ Siempre se asume que un array está ordenado.
 * El primero en profundidad es el hijo más a la izquierda. ------> con pila.
 * Si hay un camino a la meta, este lo encuentra.
 * Es inefeciente y los movimientos diagonales son costosos.
-// ver los pasos.
 
-### Distnace-First Search
-
-// ver diapositivas 
 
 ## La mejor heuristica
 * Basado en la distancia más cercana al objetivos.
@@ -539,7 +523,6 @@ Siempre se asume que un array está ordenado.
 * Uno de los más utilizados en programación de juegos
 * Es extremadamente configurable a un particular tipo de juego y mapeo. ------> flexible
 
-// agregar imagen
 * Divide el área en otro tipos de figuras.
 * El punto céntrico en cada cuadrado es llamado nodo.
 * Fórmula F= G+H. -------> G es el costo de moverse de un punto al final, H (Heuristica)costo de moverse de un cuadrado a otro.
@@ -741,7 +724,6 @@ Con el algoritmo de la mochila.
 
 * **Paso 6:**
 * Se puede usar crossover, que es seleccionar los algunos genes y unirlos con los del otro padre.
- // adjuntar tipos de cruce (uniforme , two halfs, half)
 
 * Antes durante o después del cruce se pueden cambiar los individuos.
 
