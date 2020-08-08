@@ -783,8 +783,7 @@ El contenido estático es aquel que no está conectado a base de datos y los ele
 Una aplicación web es un software que corre en un browser.
 
 Para correr un aplicación se necesitan un browser un bd service aplicatio server y web server.
-
-// adjuntar diagrama 
+ 
 
 * Backend: procesamiento de datos, lado del servidor
 * Frontend: lo que se le muestra al cliente 
