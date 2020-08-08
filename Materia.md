@@ -829,7 +829,8 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * Su idea es asignar códigos binarios lo más cortos posibles a los símbolos que ocurren con más frecuencia 
 * Aplicaciones: jpg, png
 * Ver pasos en el video.
-// adjuntar video
+
+[Video Algoritmo de Huffman](https://www.youtube.com/watch?v=m5yHxjds3_Y)
 
 
 * Los códigos se guardan para que el descompresor pueda reconstruir los datos.
@@ -862,7 +863,8 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * Se toma el diccionario con sus valores, que es su posición .
 * Se van  buscando subcadenas y se van juntando.
 * Se pueden generar valores que extra que no se usan. 
-// Buscar video 
+
+[Video Algoritmo LZW](https://www.youtube.com/watch?v=rZ-JRCPv_O8)
 
 ## Codificación Aritmética 
 Algoritmo común que se usa en los tipos de compresiones.
@@ -879,7 +881,8 @@ Algoritmo común que se usa en los tipos de compresiones.
 * **Superiores:**   AI +(AS-AI)*NS
 * **Inferiores:**   AI +(AS-AI)*NI
 * Con AI como antiguo inferior, AS antiguo superior, NI nuevo inferior y NS nuevo superior. 
-// Añadir video porque sea tonto 
+
+[Video codificación aritmética ](https://www.youtube.com/watch?v=0HrshNMph60)
 
 # Base de Datos
 Permite el almacenamiento de datos. Se dividen en varias (Centralizadas, Distribuidas, Personales, End-User, comerciales, opcionales, rotacional, nube, de grafos, Orientada a a objetos)
