@@ -3,7 +3,9 @@
 * Se revisa el programa del curso.
 * Se inicia con administración de la memoria.
 ### Clase 2 14/02/20
-No asistí a clase.
+* Continuación de Administración de memoria
+* Heap y stack
+* No asistí  a clase
 ***
 ## Semana 2
 ### Clase 1 19/02/20
