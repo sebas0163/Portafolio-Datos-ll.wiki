@@ -688,6 +688,8 @@ Tiene que tener definida la representación genética de la solución dominante 
 * Mutación es variar los bits
 * Inversión es mover bits o cambiar.
 
+![](https://github.com/sebas0163/Portafolio-Datos-ll/blob/master/algoritmo%20gen.png)
+
 ### Pasos para la creación del algoritmo genético y como funciona 
 **Pasos**
 * Se define el código de la solución
@@ -820,6 +822,8 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * Cuando el proceso alcanza una hoja el descompresor encuentra el valor original y devuelve el valor del símbolo, posterior se devuelve a la hoja
 * La cantidad de nodos por crear son 2*(n-1) con n el numero de letras y nodos padre son (2*n)-(2)
 
+![](https://github.com/sebas0163/Portafolio-Datos-ll/blob/master/huffman.png)
+
 ## Algoritmo LZ77
 * Basado en ventana corrediza. 
 * Desarrolado por Lempel y Ziv en 1977 también  fue llamado LZ1.
@@ -833,6 +837,8 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * La tripleta marca la pos de la aparición, las casillas en que se desplaza tomando datos y finalmente el carácter que sigue.
 * Se realiza una comparación con el carácter que sigue y si coinciden se va tomando el patrón en posiciones. 
 
+![](https://github.com/sebas0163/Portafolio-Datos-ll/blob/master/lz77.jpg)
+
 ## Algoritmo LZ78 
 * Se inicia con output vacío  y el index en 0.
 * Se va aumentando el index según la entrada de datos.
@@ -841,12 +847,16 @@ La compresión no siempre es recomendable, en un video si se acepta cierta compr
 * No se compone de la ventana y está compuesto por un diccionario segun el patron de las apariciones.
 * El árbol se va construyendo según las concatenaciones.
 
+![](https://github.com/sebas0163/Portafolio-Datos-ll/blob/master/lz78.jpg)
+
 ## Algoritmo LZW 
 * Se toma el diccionario con sus valores, que es su posición .
 * Se van  buscando subcadenas y se van juntando.
 * Se pueden generar valores que extra que no se usan. 
 
 [Video Algoritmo LZW](https://www.youtube.com/watch?v=rZ-JRCPv_O8)
+
+![](https://github.com/sebas0163/Portafolio-Datos-ll/blob/master/lzw.png)
 
 ## Codificación Aritmética 
 Algoritmo común que se usa en los tipos de compresiones.
